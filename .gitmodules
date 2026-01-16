@@ -1,0 +1,4 @@
+[submodule "submodules/artemis"]
+	path = submodules/artemis
+	url = https://github.com/optas/artemis.git
+	ignore = dirty
